@@ -1,1 +1,19 @@
 
+{
+  "app_control": {
+    "status": "active",
+    "min_version_code": 1,
+    "announcement": "مرحباً بكم في منصة ApexPulse للتحليل المالي الذكي",
+    "default_daily_api_limit": 800
+  },
+  "authorized_devices": [
+    {
+      "device_id": "APX-SAMPLE-0000-0000-0001",
+      "user_name": "حامد العريقي (جهاز المطور)",
+      "active": true,
+      "added_at": "2026-12-08",
+      "expires_at": "2099-12-31",
+      "notes": "الجهاز الرئيسي للمطور"
+    }
+  ]
+}
